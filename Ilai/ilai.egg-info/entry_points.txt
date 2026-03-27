@@ -1,0 +1,2 @@
+[console_scripts]
+ilai = ilai.cli:main

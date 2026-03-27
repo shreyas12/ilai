@@ -1,0 +1,4 @@
+Summarize the following text concisely.
+Do not add facts that are not in the source.
+Keep key points. Do not omit important details.
+Use bullet points for the output.

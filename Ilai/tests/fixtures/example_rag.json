@@ -1,0 +1,10 @@
+{
+  "query": "quarterly revenue drivers",
+  "prompt": "Answer using only the context below. Be concise. Be concise.",
+  "retrieval_chunks": [
+    "Revenue increased due to enterprise deals in Q3.",
+    "Revenue increased due to enterprise deals in Q3.",
+    "Unrelated marketing copy about brand colors and fonts."
+  ],
+  "token_budget": 120
+}
